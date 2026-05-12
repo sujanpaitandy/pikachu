@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #333333ca;
+}
+
+/* Main Card */
+.card{
+    position: relative;
+    width: 800px;
+    height: 420px;
+    background: #f3e4b3;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Yellow left section */
+.left{
+    position: relative;
+    width: 50%;
+    height: 100%;
+    background: #ffd102;
+    padding: 40px;
+}
+
+/* Logo */
+.logo{
+    width: 90px;
+}
+
+/* Small heading */
+.small-text{
+    margin-top: 25px;
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: #444;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+/* Heading */
+h1{
+    font-size: 58px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 10px;
+}
+
+/* Paragraph */
+.desc{
+    margin-top: 15px;
+    width: 280px;
+    line-height: 1.7;
+    color: #333;
+    font-size: 14px;
+}
+
+/* Button */
+button{
+    margin-top: 25px;
+    border: none;
+    background: transparent;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Bottom circle */
+.circle{
+    position: absolute;
+    width: 90px;
+    height: 90px;
+    border: 7px solid rgba(82, 68, 0, 0.15);
+    border-radius: 50%;
+    bottom: -20px;
+    left: 20px;
+}
+
+/* Pikachu Image */
+.pikachu{
+    position: absolute;
+    scale: 1.2;
+    width: 330px;
+    right: 90px;
+    left: 250px;
+    top: 70px;
+}
+
+/* Menu */
+.menu{
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    font-size: 24px;
+    color: #555;
+}
+
+/* Dots */
+.dots{
+    position: absolute;
+    right: 35px;
+    top: 170px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.dots span{
+    width: 5px;
+    height: 5px;
+    background: #444;
+    border-radius: 50%;
+}
+.pokeball{
+    position: absolute;
+    width: 100px;
+    left: 20px;
+    bottom: -40px;
+    scale: 1.1;
+    opacity: 0.4;
+}
